@@ -26,3 +26,17 @@ Features include
  * Optional USB support (host or device)
 
 Latest release is [v1.0](https://github.com/zeldin/RVCop64/releases/tag/v1.0)
+
+## foboot
+
+[foboot](https://github.com/zeldin/foboot) is the bootloader for the Orange Cartridge.
+It is stored at the beginning of the flash ROM, and is automatically loaded when the
+cartridge is powered on.  If the pushbutton on the cartridge is pressed down at that
+time, a DFU USB interface is presented to allow programming of the user area of the
+flash.  If the button is not pressed, the bitstream in the user area is loaded and
+started instead.
+
+In order to prevent accidental bricking, the bootloader can only be reprogrammed
+using the JTAG interface.
+
+Latest release is [v4.1](https://github.com/zeldin/foboot/releases/tag/v4.1)
