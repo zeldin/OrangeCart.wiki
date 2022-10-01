@@ -12,7 +12,7 @@ It implements the following improvements over the standard REU:
    functionality for autonomous load into the expansion memory
  * Example movie player application in ROML
 
-Latest release is [v1.1](https://github.com/zeldin/super-reu/releases/tag/v1.1)
+Latest release is [v1.2](https://github.com/zeldin/super-reu/releases/tag/v1.2)
 
 ## RVCop64
 
